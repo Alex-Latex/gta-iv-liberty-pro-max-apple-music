@@ -5,7 +5,7 @@
 set -euo pipefail
 HERE="$(cd "$(dirname "$0")" && pwd)"
 DEST="${1:-liberty-pro-max}"
-REF="${LPM_REF:-b515cad}"   # the Liberty Pro Max commit these patches were made and tested on
+REF="${LPM_REF:-9e55469}"   # the Liberty Pro Max commit these patches were made and tested on
 
 [ -e "$DEST" ] && { echo "The folder '$DEST' already exists: give another name or remove it."; exit 1; }
 command -v git >/dev/null || { echo "git is needed."; exit 1; }

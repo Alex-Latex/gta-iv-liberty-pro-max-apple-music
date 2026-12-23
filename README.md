@@ -2,7 +2,7 @@
 
 Your Apple Music playlist plays on **Independence FM** inside the game, like one more radio station: the host and the news come in between songs, the music goes down while the host talks, and everything follows the game's normal radio rules.
 
-It is an optional extra for [Liberty Pro Max](https://github.com/Awis13/liberty-pro-max) (GTA IV PC 1.0.8.0 on Mac). **Made against Liberty Pro Max `main` at commit `b515cad` (after v0.7.0-beta). Status: tested by playing on an M1 Pro.**
+It is an optional extra for [Liberty Pro Max](https://github.com/Awis13/liberty-pro-max) (GTA IV PC 1.0.8.0 on Mac). **Made against Liberty Pro Max v0.7.1-beta (commit `9e55469`). Status: the previous base (`b515cad`) was tested by playing on an M1 Pro; this base compiles and the patch applies cleanly, but it has not been played yet.**
 
 ## What it does
 
